@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;
+  padding: 20px;
+  background-color: #121212; /* HEX gelap */
+  color: rgb(245, 245, 245); /* RGB putih terang */
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+
+h1,
+h2 {
+  font-weight: 700;
+  color: #ffffff;
+}
+
+
+#judul-utama {
+  text-align: center;
+  font-size: 32px;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+
+h2 {
+  font-size: 20px;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+
+.kartu {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 32px 28px;
+  background-color: hsl(0, 0%, 9%); 
+  border: 5px solid #38d6ff; 
+}
+
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+}
+
+nav a {
+  display: inline-block;
+  padding: 8px 16px;
+  border: 2px solid #38d6ff;
+  color: rgb(245, 245, 245);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+nav a:hover {
+  background-color: #38d6ff;
+  color: #121212;
+}
+
+
+.foto-banner {
+  display: block;
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  object-position: center 75%;  /* wajah jadi di tengah bingkai */
+  margin: 0 0 24px;
+  padding: 6px;
+  border: 3px solid #38d6ff;
+  background-color: #121212;
+}
+
+.konten-bio {
+  margin: 24px 0;
+  padding: 16px 20px;
+  border: 2px solid #38d6ff;
+  background-color: hsl(0, 0%, 12%);
+}
+
+
+.konten-bio p {
+  margin: 10px 0;
+}
+
+
+#proyek {
+  margin-top: 32px;
+  
+}
+
+
+.grid-proyek {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.kartu-proyek {
+  padding: 12px;
+  background-color: #121212;
+  border: 2px solid #38d6ff;
+}
+
+.kartu-proyek img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  object-position: center 55%;
+  margin-bottom: 10px;
+}
+
+.kartu-proyek h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+  color: #ffffff;
+}
+
+.kartu-proyek p {
+  margin: 0;
+  font-size: 14px;
+  color: #e0e0e0;
+}
+
+.grid-proyek .unggulan {
+  grid-column: span 2;
+}
+
+
+.footer-kartu {
+  margin-top: 36px;
+  text-align: center;
+  font-size: 14px;
+  color: #e0e0e0;
+}
+
+
+@media (max-width: 600px) {
+  .kartu {
+    padding: 24px 16px;
+  }
+
+  .grid-proyek {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-proyek .unggulan {
+    grid-column: auto;
+  }
+}
